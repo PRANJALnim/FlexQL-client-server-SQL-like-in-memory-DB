@@ -1,0 +1,4 @@
+flexql-client
+flexql_data/
+*.o
+*.log
